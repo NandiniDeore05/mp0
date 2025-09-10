@@ -5,10 +5,14 @@ body {
     background-color: white;
     font-family: Arial, sans-serif;
     color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
 }
 
 .card {
-    background-color: #6f6d6d;
+    background-color: #020649;
     width: 600px;
     margin: 50px auto;
     padding: 20px;
@@ -36,7 +40,7 @@ h3 {
 a {
     display: block;
     margin-bottom: 20px;
-    color: #1f0496;
+    color: #f14805;
     text-decoration: none;
     font-weight: bold;
     text-decoration: underline;
